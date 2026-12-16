@@ -28,7 +28,8 @@
 
 <!-- Add a screenshot of your game as screenshot.png in this repo, then it will show here -->
 <div align="center">
-  <img src="screenshot.png" alt="Flappy Bird Gameplay" width="600">
+  <img src="screenshot1.png" alt="Flappy Bird Gameplay" width="600">
+  <img src="screenshot2.png" alt="Flappy Bird Gameplay" width="600">
 </div>
 
 ---
