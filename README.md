@@ -3,7 +3,10 @@
 # 🐦 Flappy Bird
 
 ### A Flappy Bird clone built with Unity 6 & C#, playable right in your browser
-
+<div align="center">
+  <img src="<img width="1800" height="600" alt="image" src="https://github.com/user-attachments/assets/c3f2d6c6-a972-4403-9484-2034452b78ba" />
+" width="600">
+</div>
 <br>
 
 [![Play Live](https://img.shields.io/badge/▶_PLAY_LIVE-Click_Here-brightgreen?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ayush-joshii.github.io/Flappybird-game/)
